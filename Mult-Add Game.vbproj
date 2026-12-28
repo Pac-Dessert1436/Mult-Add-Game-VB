@@ -4,12 +4,13 @@
     <OutputType>Exe</OutputType>
     <RootNamespace>Mult_Add_Game</RootNamespace>
     <TargetFramework>net10.0</TargetFramework>
+    <OptionExplicit>On</OptionExplicit>
+    <OptionStrict>On</OptionStrict>
+    <OptionInfer>On</OptionInfer>
   </PropertyGroup>
 
   <ItemGroup>
-    <Reference Include="VbPixelGameEngine">
-      <HintPath>vbPixelGameEngine.dll</HintPath>
-    </Reference>
+    <PackageReference Include="vbPixelGameEngine" Version="1.1.0" />
   </ItemGroup>
 
 </Project>
